@@ -1,0 +1,13 @@
+Do not copy our virtual environment or cache files into the container
+
+.venv/
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+Do not copy the local SQLite database; the container should start fresh
+
+(In a real enterprise app, we would connect to an external PostgreSQL database)
+
+*.db

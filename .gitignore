@@ -1,0 +1,19 @@
+Environments
+
+.venv/
+env/
+venv/
+
+Database files
+
+*.db
+*.sqlite3
+
+Python Cache
+
+pycache/
+*.pyc
+
+IDEs
+
+.vscode/
